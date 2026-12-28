@@ -1,0 +1,13 @@
+# Local MongoDB for development:  docker compose up -d
+# Then set MONGODB_URI=mongodb://127.0.0.1:27017/docugraph in server/.env
+services:
+  mongo:
+    image: mongo:8
+    container_name: docugraph-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - docugraph-data:/data/db
+
+volumes:
+  docugraph-data:

@@ -1,0 +1,27 @@
+Acme Technologies — Employee Handbook (sample document for DocuGraph AI)
+
+Remote Work Policy
+Employees may work remotely for up to three days per week. Remote work
+requires manager approval at least one week in advance. New joiners are
+eligible for remote work after completing their first ninety days.
+
+Leave Policy
+Every employee receives twenty four days of paid leave per year. Unused
+leave up to ten days can be carried forward to the next calendar year.
+Sick leave is separate and requires a medical certificate beyond two days.
+
+Learning Budget
+The annual learning budget is 50000 rupees per employee for courses,
+books and conferences. Claims must be submitted within thirty days of
+the purchase date with a valid invoice.
+
+Refund Policy
+Customers may request a full refund within thirty days of purchase.
+Refunds are processed to the original payment method within seven
+working days. Digital products that have been downloaded are not
+eligible for a refund.
+
+Support
+The support team is available Monday to Friday, nine in the morning to
+six in the evening. Support email is help@example.com and the average
+first response time is four working hours.
