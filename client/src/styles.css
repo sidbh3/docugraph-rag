@@ -1,0 +1,103 @@
+/* DocuGraph AI — dark, compact, no CSS framework. */
+:root {
+  color-scheme: dark;
+  --bg: #0b1020;
+  --panel: #131a30;
+  --panel-2: #1a2340;
+  --border: #27335c;
+  --text: #e8ecf8;
+  --muted: #97a3c4;
+  --accent: #6c8cff;
+  --accent-2: #38d9a9;
+  --danger: #ff7a90;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: radial-gradient(1100px 500px at 20% -10%, #1c2a5e 0%, var(--bg) 55%);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.layout { max-width: 1180px; margin: 0 auto; padding: 24px 18px 40px; }
+
+header {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  gap: 18px; flex-wrap: wrap; margin-bottom: 20px;
+}
+header h1 { margin: 0; font-size: 30px; letter-spacing: -0.02em; }
+header p { margin: 4px 0 0; }
+.health { text-align: right; }
+
+.grid { display: grid; grid-template-columns: 360px 1fr; gap: 18px; align-items: start; }
+@media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+.center { display: grid; place-items: center; padding-top: 40px; }
+
+.card {
+  background: linear-gradient(180deg, var(--panel-2), var(--panel));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+.card h2 { margin: 0 0 12px; font-size: 17px; }
+
+.row { display: flex; align-items: center; gap: 10px; }
+.between { justify-content: space-between; }
+.muted { color: var(--muted); }
+.small { font-size: 12.5px; }
+.error { color: var(--danger); font-size: 14px; }
+
+input {
+  width: 100%; padding: 11px 12px; margin-bottom: 10px;
+  background: #0d1430; color: var(--text);
+  border: 1px solid var(--border); border-radius: 10px; outline: none;
+}
+input:focus { border-color: var(--accent); }
+input[type="checkbox"] { width: auto; margin: 0; accent-color: var(--accent); }
+
+button {
+  padding: 10px 16px; border: 0; border-radius: 10px; cursor: pointer;
+  background: linear-gradient(135deg, var(--accent), #8a6cff);
+  color: white; font-weight: 600;
+}
+button:disabled { opacity: 0.55; cursor: not-allowed; }
+button.ghost { background: transparent; color: var(--muted); border: 1px solid var(--border); }
+button.ghost.danger { color: var(--danger); padding: 4px 10px; }
+
+.auth { width: min(380px, 100%); display: flex; flex-direction: column; }
+.auth .ghost { margin-top: 10px; }
+
+.doc-list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 10px; }
+.doc { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; background: rgba(255,255,255,0.02); }
+.doc-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 250px; }
+
+.badge {
+  font-size: 10.5px; font-weight: 700; letter-spacing: 0.04em;
+  padding: 2px 7px; border-radius: 999px; border: 1px solid var(--border);
+}
+.badge.ready { color: var(--accent-2); }
+.badge.processing { color: #ffd166; }
+.badge.failed { color: var(--danger); }
+
+.chat { display: flex; flex-direction: column; min-height: 560px; }
+.messages { flex: 1; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; padding-right: 4px; }
+.message { border-radius: 12px; padding: 12px 14px; max-width: 92%; }
+.message p { margin: 0; line-height: 1.55; white-space: pre-wrap; }
+.message.user { align-self: flex-end; background: linear-gradient(135deg, #2b3f8f, #3d2f8f); }
+.message.assistant { align-self: flex-start; background: rgba(255,255,255,0.04); border: 1px solid var(--border); }
+
+.citations { display: grid; gap: 8px; margin-top: 12px; }
+.citation { border-left: 3px solid var(--accent-2); padding: 6px 10px; background: rgba(56,217,169,0.06); border-radius: 0 8px 8px 0; }
+.citation p { margin: 4px 0 0; }
+
+.trace { margin-top: 12px; font-size: 13px; }
+.trace summary { cursor: pointer; color: var(--muted); }
+.trace ol { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 4px; }
+
+.ask { display: flex; gap: 10px; margin-top: 16px; }
+.ask input { margin: 0; flex: 1; }
